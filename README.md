@@ -1,4 +1,4 @@
-# Kotlin Game Score Tracker - Lab 6
+# Lab 6 - Créer des classes et calculer un score de jeu (méthodes, propriétés, fonctions)
 
 Ce projet est une application console simple développée en **Kotlin** qui simule le suivi des scores pour deux joueurs sur plusieurs niveaux.
 
