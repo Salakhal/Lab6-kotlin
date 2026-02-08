@@ -17,4 +17,4 @@ L'objectif de ce laboratoire était de mettre en pratique les concepts de base d
 
 
 ## ✅ Résultat attendu
-Le programme affichera le nom du gagnant, son score total accumulé ainsi que son meilleur score individuel (Personal Best).
+<img width="846" height="140" alt="image" src="https://github.com/user-attachments/assets/9a2aedf7-b9d6-4e18-9bb1-88ffbf14a87e" />
